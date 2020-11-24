@@ -24,19 +24,27 @@ It works with the following products of WEY Technology AG:
 ## Tested Distributions
 
 * Ubuntu 18.04 LTS, 20.04 LTS
-* CentOS 7. 8
+* CentOS 7, 8
 * IgelOS (work in progress)
 * Solaris 11.4
 
-Other distributions should work too, the installation of the software / autostart / rights might differ. Please provide feedback and feel free to provide PR with changes that are needed to make the software run on other distributions and versions.
+Other distributions should work too, as long as X.org is used as session window system. The installation of the software / autostart / rights might differ per distribution. Please provide feedback and feel free to provide PR with changes that are needed to make the software run on other distributions and versions.
 
 ## Known Limitations
 * Only works with X.org Window System at the moment
 * On some distributions Mouse Switching does not work on the login screen, due to missing user rights
 
 
-## How to install and use
+### How to install
 
-## How to build the software
+get the latest binary release suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
 
-see the [building guide](Building)
+### How to use
+
+After installing the package simply logoff and login. lmss should be started and useable.
+
+### How to build
+
+Run `build.sh` to build the project, you may need to install additional software first.
+
+see [building guide](Building) for more details.
