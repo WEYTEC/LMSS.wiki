@@ -28,4 +28,4 @@ Mouse Switching does not work on the login screen, due to missing user rights
 
 ## How to build the software
 
-see the building guide
+see the [building guide](Building)
