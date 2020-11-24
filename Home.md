@@ -23,3 +23,9 @@ The software needs to be installed on all source PC to enable the switching betw
 
 [WIP]
 Mouse Switching does not work on the login screen, due to missing user rights
+
+## How to install and use
+
+## How to build the software
+
+see the building guide
