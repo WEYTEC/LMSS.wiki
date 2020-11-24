@@ -1,28 +1,30 @@
 # Linux Mouse Switching Software
 
-This software enables mouse switching for the following products of WEY Technology AG:
+This software enables mouse switching for linux based operating systems. The software needs to be installed on all source PCs to enable the switching between the PCs by moving the mouse to the edge of the desktop.
 
-- IP Remote Transmitter family
-    * 24870T	IP Remote I Transmitter
-    * 24872T	IP Remote II DVI Transmitter
-    * 24872TDP	IP Remote II DP Transmitter
-    * 24873T	IP Remote III 4K Transmitter
-    * 24874T	IP Remote IV Transmitter
+It works with the following products of WEY Technology AG:
 
-- Deskswitch III
+- WEYTEC IP Remote Transmitter family
+    * IP Remote I Transmitter (Part No. 24872T)
+    * IP Remote II DVI Transmitter (Part No. 24872T)
+    * IP Remote II DP Transmitter (Part No. 24872TDP)
+    * IP Remote III 4K Transmitter (Part No. 24873T)
+    * IP Remote IV Transmitter (Part No. 24874T)
 
-The software needs to be installed on all source PC to enable the switching between source PC by moving the mouse to the edge of the desktop.
+- WEYTEC USB Deskswitch III (Part No: 22412S)
 
-## Tested Distibutions
+
+## Tested Distributions
 
 * Ubuntu 18, 20
 * CentOS 7
 * IgelOS (work in progress)
+* Solaris 11.4
 
 ## Known Limitations
 
-[WIP]
-Mouse Switching does not work on the login screen, due to missing user rights
+On some distributions Mouse Switching does not work on the login screen, due to missing user rights
+
 
 ## How to install and use
 
