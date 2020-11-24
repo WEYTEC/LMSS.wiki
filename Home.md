@@ -23,10 +23,12 @@ It works with the following products of WEY Technology AG:
 
 ## Tested Distributions
 
-* Ubuntu 18, 20
-* CentOS 7
+* Ubuntu 18.04 LTS, 20.04 LTS
+* CentOS 7. 8
 * IgelOS (work in progress)
 * Solaris 11.4
+
+Other distributions should work too, the installation of the software / autostart / rights might differ. Please provide feedback and feel free to provide PR with changes that are needed to make the software run on other distributions and versions.
 
 ## Known Limitations
 * Only works with X.org Window System at the moment
