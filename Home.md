@@ -37,7 +37,7 @@ Other distributions should work too, as long as X.org is used as session window 
 
 ### How to install
 
-get the latest binary release suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
+Get the latest binary release suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
 
 ### How to use
 
