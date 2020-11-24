@@ -26,8 +26,8 @@ It works with the following products of WEY Technology AG:
 * Solaris 11.4
 
 ## Known Limitations
-
-On some distributions Mouse Switching does not work on the login screen, due to missing user rights
+* Only works with X.org Window System at the moment
+* On some distributions Mouse Switching does not work on the login screen, due to missing user rights
 
 
 ## How to install and use
