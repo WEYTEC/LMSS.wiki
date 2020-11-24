@@ -1,10 +1,13 @@
 # Linux Mouse Switching Software
 
-This software enables mouse switching for linux based operating systems. The software needs to be installed on all source PCs to enable the switching between the PCs by moving the mouse to the edge of the desktop.
-
+This software enables mouse switching for linux based operating systems. 
 This software scans the mouse’s position and sends the appropriate commands to the WEYTEC devices via the USB Interface. 
-The configuration itself must be performed either over the Smart Touch Tool or the WDP Configuration Console or in case of the USB Deskswitch III, with
-the setup tool.
+The software needs to be installed on all source PCs to enable the switching between the PCs by moving the mouse to the edge of the desktop.
+
+The software itself needs no configuration, USB devices are detected automatically.
+
+The system configuration must be performed either over the Smart Touch Tool or the WDP Configuration Console or in case of the USB Deskswitch III, with
+the Deskswitch setup tool. 
 
 It works with the following products of WEY Technology AG:
 
