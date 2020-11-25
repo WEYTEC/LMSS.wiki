@@ -1,4 +1,4 @@
-# Linux Mouse Switching Software
+# Mouse Switching Software
 
 This software enables mouse switching for linux based operating systems. 
 This software scans the mouse’s position and sends the appropriate commands to the WEYTEC devices via the USB Interface. 
