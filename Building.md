@@ -32,5 +32,5 @@ Here is where it gets a bit more complicated, but Solaris users will already kno
 run `build-solaris.sh` to lint the provided package dependency resolution file. 
 You may now deploy to your own repo.
 
-Futher Information is available here:
+Further Information is available here:
 [Solaris Building Package Guide](https://docs.oracle.com/cd/E37838_01/html/E61051/pkgcreate.html)
