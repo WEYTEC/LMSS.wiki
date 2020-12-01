@@ -20,13 +20,17 @@ to compile the project without cmake one can run:
 
 
 ## Building the Packages
+### Linux
+* for rpm-based distros: `cpack -G RPM`
 
-for rpm-based distros:
-`cpack -G RPM`
-
-for deb-based ones:
-`cpack -G DEB`
+* for deb-based ones: `cpack -G DEB`
 
 
-for solaris:
-`TBD`
+### Solaris:
+Here is where it gets a bit more complicated, but Solaris users will already know this. Or PR a simpler way :-)
+
+run `build-solaris.sh` to lint the provided package dependency resolution file. 
+You may now deploy to your own repo.
+
+Futher Information is available here:
+[Solaris Building Package Guide](https://docs.oracle.com/cd/E37838_01/html/E61051/pkgcreate.html)
