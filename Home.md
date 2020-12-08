@@ -41,7 +41,7 @@ Get the latest binary release suitable for your distro (deb/rpm based) and insta
 
 ### How to use
 
-After installing the package simply logoff and login. lmss should be started and useable.
+After installing the package simply logoff and login lmss should be started and useable.
 
 ### How to build
 
