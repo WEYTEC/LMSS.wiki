@@ -10,7 +10,7 @@ So in order to enable a more verbose logging you may want to start lmss with `lm
 * level 1-3: syslog
 * level 4: terminal (stdout)
 
-LMSS logs written to syslog for levels 1 to 3 can be read on recent distributions with journalctl.
+LMSS logs written to syslog for levels 1 to 3 can be read with journalctl on recent distributions.
 
 Level 4 is **very** verbose and therefor logs directly to the terminal its started in as it would clutter your syslog very fast.
 
