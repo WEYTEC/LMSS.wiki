@@ -5,7 +5,7 @@
 ### Graphical Package Manager
 
 Get the latest binary [release](https://github.com/WEYTEC/LMSS/releases) suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
-On most distributions just navigate to your downloaded package and double click it, a graphical package manager will guide you through the install process.
+On most distributions just navigate to your downloaded package and _double click_ it, a graphical package manager will guide you through the install process.
 
 ### CLI Package Manager
 
