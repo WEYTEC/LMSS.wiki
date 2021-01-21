@@ -4,8 +4,11 @@
 
 ### Graphical Package Manager
 
-Get the latest binary [release](https://github.com/WEYTEC/LMSS/releases) suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
+Download the latest binary [release](https://github.com/WEYTEC/LMSS/releases) suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
 On most distributions just navigate to your downloaded package and _double click_ it, a graphical package manager will guide you through the install process.
+
+**NOTE**: On some distributions (e.g. Ubuntu) you must choose _`download file`_ in your browser, as _`Open with -> Software Install`_ will fail with a message like: "Failed to install file: not supported"
+
 
 ### CLI Package Manager
 
