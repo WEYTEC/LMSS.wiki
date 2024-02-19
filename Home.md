@@ -23,10 +23,11 @@ It works with the following products of WEY Technology AG:
 
 ## Tested Distributions
 
-* Ubuntu 18.04 LTS, 20.04 LTS
+* Ubuntu 20.04 LTS, 22.04 LTS
 * CentOS 7, 8
-* IgelOS (work in progress)
-* Solaris 11.4
+* AlmaLinux 8.9
+* Rocky Linux 8
+* RHEL® 7.9
 
 Other distributions should work too, as long as X.org is used as session window system. The installation of the software / autostart / rights might differ per distribution. Please provide feedback and feel free to provide PR with changes that are needed to make the software run on other distributions and versions.
 
@@ -37,7 +38,7 @@ Other distributions should work too, as long as X.org is used as session window 
 
 ### How to install
 
-Get the latest binary release suitable for your distro (deb/rpm based) and install the package with your favourite package manager.
+Get the latest binary release suitable for your distro (deb/rpm based) and install the package with your favorite package manager.
 On most distributions just navigate to your downloaded package and double click it, a graphical package manager will guide you through the install process.
 For terminal Linux users:
 * deb-based (Ubuntu, Debian, ...): `sudo dpkg -i /PATH/TO/PACKAGE.deb`
@@ -45,7 +46,7 @@ For terminal Linux users:
 
 ### How to use
 
-After installing the package simply logoff and login lmss should be started and useable.
+After installing the package simply logoff and login lmss should be started and use able.
 
 ### How to build
 
