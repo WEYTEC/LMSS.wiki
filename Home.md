@@ -32,7 +32,7 @@ It works with the following products of WEY Technology AG:
 
 ⚠️ USB Deskswitch Firmware 1.9 (08.07.2026) or newer is required since LMSS 4.2.x
 
-* WEYTEC smartTOUCH (22002/220023)
+* WEYTEC smartTOUCH (22002/22003)
 
 ⚠️  smartTOUCH firmware 8.7 (26.03.2024) or newer is required since LMSS 4.2.x
 
