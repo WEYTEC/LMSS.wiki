@@ -73,10 +73,12 @@ The config file format consists of one screen configuration per line in the form
 
 A sample file of 4 FHD screens next to each other would look like this:
 
-```1920x1080+0+0
+```
+1920x1080+0+0
 1920x1080+1920+0
 1920x1080+3840+0
-1920x1080+5760+0```
+1920x1080+5760+0
+```
 
 ### How to build
 
