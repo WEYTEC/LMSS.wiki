@@ -29,10 +29,12 @@ It works with the following products of WEY Technology AG:
     * smartCONNECTOR III (MX) (Part No. 22011-MX)
 
 * WEYTEC USB Deskswitch III (Part No: 22412S) (Firmware >= 1.9)
-    ⚠️ USB Deskswitch Firmware 1.9 (08.07.2026) or newer is required since LMSS 4.2.x
+
+⚠️ USB Deskswitch Firmware 1.9 (08.07.2026) or newer is required since LMSS 4.2.x
 
 * WEYTEC smartTOUCH (22001/2/3)
-    ⚠️  smartTOUCH firmware 8.7 (26.03.2024) or newer is required since LMSS 4.2.x
+
+⚠️  smartTOUCH firmware 8.7 (26.03.2024) or newer is required since LMSS 4.2.x
 
 * WEYTEC smartTOUCH (MX) (22003BK-MX)
 
