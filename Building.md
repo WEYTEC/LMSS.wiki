@@ -5,10 +5,10 @@ Run `build.sh` to build the project, you may need to install additional software
 ## Compiling the Software
 
 On ubuntu you will need to install some packages in order to be able to compile this project:
-`sudo apt install libxrandr-dev libx11-dev libusb-1.0-0-dev build-essential git cmake`
+`sudo apt install libxrandr-dev libx11-dev libxi-dev libusb-1.0-0-dev build-essential git cmake`
 
 on CentOS this would more look like:
-`sudo yum install libXrandr-devel libX11-devel libusbx-devel git gcc gcc-c++ cmake`
+`sudo yum install libXrandr-devel libX11-devel libXi-devel libusbx-devel git gcc gcc-c++ cmake`
 
 on Solaris:
 `sudo pkg install gcc gcc-c++ gnu-binutils git cmake pkg-info`
